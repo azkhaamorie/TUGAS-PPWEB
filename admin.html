@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+            height: 100vh;
+
+            background-image: url("image.png");
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+        }
+
+        .table {
+            background-color: rgb(61, 61, 61);
+            padding: 16px;
+            width: max-content;
+            text-align: center;
+            border-radius: 12px;
+            max-width: 350px;
+            color: white;
+            
+        }
+
+        .table button {
+            background-color: rgb(132, 132, 132);
+            color: white;
+            border-radius: 6px;
+            transition: 0.5s;
+        }
+
+        .table input {
+            border-radius: 6px;
+        }
+
+        .table button:hover {
+            background-color: aliceblue;
+            color: black;
+        }
+
+        .logo {
+            display: block;
+            width: 100px;
+            margin-bottom: 500px;
+        }
+
+        .table img {
+            width: 150px
+        }
+
+        .btn {
+            color: white;
+            text-decoration: none;
+            transition: 0.5s;
+        }
+
+        a:hover {
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <div class="table">
+        <img src="damart.png">  
+        <h3>Halo Admin!</h3>
+        <table border="0" cellpadding="14">
+            <tr>
+                <td><b>Username</td>
+                <td><input type="text" required></td>
+            </tr>
+            <tr>
+                <td><b>Password</td>
+                <td><input type="text" required></td>
+            </tr>
+            <tr>
+                <td><a href="login.html">Guest?</a></td>
+                <td><button type="submit"><a class="btn" href="adminstrator.html">Login</a></button> <button type="reset">Reset</button></td>
+            </tr>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        body {
+            margin: 0;
+        }
+
+        .menu {
+            display: flex;
+            justify-content: space-between;
+            background-color: rgb(60, 60, 60);
+            position: fixed;
+            width: 100%;
+        }
+
+        .nav {
+            padding: 10px;
+        }
+
+        .nav a  {
+            color: rgb(255, 255, 255);
+            text-align: center;
+            text-decoration: none;
+            padding: 10px;
+            font-size: 25px;
+            transition: 0.9s;
+            margin: 0;
+            font-weight: 500;
+        }
+
+        .nav a:hover {
+            background-color: rgb(50, 50, 50);
+        }
+
+        .menu input {
+            border-radius: 12px;
+            font-size: 20px;
+            margin-top: 4px;
+            margin-right: 25px;
+            padding: 5px;
+        }
+
+        .gambar {
+            display: flex;
+            justify-content: center;
+        }
+
+        .gambar img {
+            width: 350px;
+        }
+
+        .card {
+            display: flex;
+            justify-content: center;
+            gap: 40px;
+        }
+
+        .mesincuci {
+            box-shadow: 5px 5px 25px rgb(182, 182, 182);
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.5s;
+        }
+
+        .tv {
+            box-shadow: 5px 5px 25px rgb(182, 182, 182);
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.5s;
+        }
+
+        .rog {
+            box-shadow: 5px 5px 25px rgb(182, 182, 182);
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.5s;
+        }
+
+        .Tuf {
+            box-shadow: 5px 5px 25px rgb(182, 182, 182);
+            border-radius: 8px;
+            text-align: center;
+            transition: 0.5s;
+        }
+
+        .mesincuci:hover {
+            transform: scale(1.1);
+        }
+
+        .tv:hover {
+            transform: scale(1.1);
+        }
+
+        .rog:hover {
+            transform: scale(1.1);
+        }
+
+        .Tuf:hover {
+            transform: scale(1.1);
+        }
+
+        .item {
+            flex-grow: 1;
+        }
+
+        button {
+            color: white;
+            padding: 6px;
+            border-radius: 9px;
+            background-color: black;
+            transition: 0.5s;
+            padding: 9px;
+        }
+
+        button:hover {
+            background-color: white;
+            color: black;
+        }
+        
+        .tombolnipu {
+            display: flex;
+            justify-content: center;
+            margin: 50px;
+        }
+    </style>
+</head>
+<body>
+    <div class="menu">
+        <div class="nav">
+            <a href="#">Beranda</a>
+            <a href="#">Data Produk</a>
+            <a href="#">Profil</a>
+        </div>
+        <div class="search">
+            <input type="text" placeholder="Search..">
+        </div>
+    </div>    
+
+    <div class="beranda">
+        <div class="gambar">
+            <img src="damart.png">
+        </div>
+        <div class="text">
+            <h3 style="text-align: center;">OKTOBER DEAL</h3>
+            <div class="card">
+                <div class="mesincuci">
+                    <img src="mesin cuci.png">
+                    <h3>SAMSUNG Washmachine</h3>
+                    <p>Rp.8.699.00</p>
+                </div>
+                <div class="tv">
+                    <img src="image copy.png">
+                    <h3>SAMSUNG TV 44" A-8</h3>
+                    <p>Rp.9.599.000</p>
+                </div>
+                <div class="rog">
+                    <img src="image copy 2.png">
+                    <h3>ASUS ROG Phone 9</h3>
+                    <p>Rp.10.999.999</p>
+                </div>
+                <div class="Tuf">
+                    <img src="image copy 3.png">
+                    <h3>ASUS TUF Gaming F16</h3>
+                    <p>Rp.25.999.999</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="tombolnipu">    
+        <button onclick="ShowAlert()">Next Product>></button>
+    </div>
+    <script>
+        function ShowAlert() {
+            alert("MAAF BELUM RESTOCK!")
+        }
+    </script>
+</body>
+</html>
